@@ -18,11 +18,15 @@
   "homepage": "https://github.com/Albertech2005/eolas-openclaw-mcp",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Albertech2005/eolas-openclaw-mcp.git"
+    "url": "git+https://github.com/Albertech2005/eolas-openclaw-mcp.git"
   },
   "openclaw": {
-    "extensions": ["./index.ts"],
-    "skills": ["./skills"]
+    "extensions": [
+      "./index.ts"
+    ],
+    "skills": [
+      "./skills"
+    ]
   },
   "files": [
     "index.ts",
