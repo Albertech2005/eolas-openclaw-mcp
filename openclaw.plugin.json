@@ -1,0 +1,34 @@
+{
+  "id": "eolas-openclaw-mcp",
+  "name": "EOLAS MCP",
+  "description": "Bridges EOLAS Edge (on-chain trading) and EOLAS Reach (social) into native OpenClaw agent tools. Trade perps on Orderly Network, post to X and Telegram — all from one conversation.",
+  "version": "1.0.0",
+  "openclaw": {
+    "extensions": ["./index.ts"],
+    "skills": ["./skills"]
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "telegramBotToken": { "type": "string" },
+      "creatorBidApiKey": { "type": "string" },
+      "replicateApiToken": { "type": "string" }
+    }
+  },
+  "uiHints": {
+    "telegramBotToken": {
+      "label": "Telegram Bot Token",
+      "placeholder": "8677638832:AAH...",
+      "sensitive": true
+    },
+    "creatorBidApiKey": {
+      "label": "CreatorBid API Key (X/Twitter posting)",
+      "sensitive": true
+    },
+    "replicateApiToken": {
+      "label": "Replicate API Token (image/video generation)",
+      "sensitive": true
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "eolas-openclaw-mcp",
+  "version": "1.0.0",
+  "description": "OpenClaw plugin — bridges EOLAS Edge (trading) and EOLAS Reach (social) MCP tools natively into your AI agent",
+  "keywords": [
+    "openclaw",
+    "eolas",
+    "mcp",
+    "trading",
+    "defi",
+    "orderly",
+    "crypto",
+    "agent",
+    "perps"
+  ],
+  "author": "Albertech2005",
+  "license": "MIT",
+  "homepage": "https://github.com/Albertech2005/eolas-openclaw-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Albertech2005/eolas-openclaw-mcp.git"
+  },
+  "openclaw": {
+    "extensions": ["./index.ts"],
+    "skills": ["./skills"]
+  },
+  "files": [
+    "index.ts",
+    "openclaw.plugin.json",
+    "skills",
+    "README.md"
+  ]
+}
